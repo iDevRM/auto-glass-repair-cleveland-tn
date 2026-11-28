@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.clevelandautoglassrepair.com/sitemap.xml
